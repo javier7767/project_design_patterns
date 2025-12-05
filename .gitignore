@@ -1,0 +1,10 @@
+# Entornos virtuales
+venv/
+
+# Archivos de caché de Python
+__pycache__/
+*.pyc
+
+# Archivos de la base de datos de mock (si los hay)
+db.json
+db_bck.json
